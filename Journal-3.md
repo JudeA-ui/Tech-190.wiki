@@ -1,0 +1,1 @@
+In this weeks work, there wasn't much to write about but what I found intrestine or what I learn was how to use unity (how to incorporate things things make it work for my project)
